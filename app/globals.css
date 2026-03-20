@@ -1,0 +1,22 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+  background-color: #F5F5F3;
+}
+
+body {
+  background-color: #F5F5F3;
+  color: #1A1A1A;
+}
+
+.card-shadow {
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.08);
+}
